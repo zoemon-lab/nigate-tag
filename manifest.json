@@ -1,0 +1,27 @@
+{
+  "name": "ニガテタグ｜苦手の見える化と個別課題",
+  "short_name": "ニガテタグ",
+  "description": "単元の内容をタグ（例：正負の数の減法、分配法則、移項…）として作り、生徒×タグの表をタップして「ニガテ（赤）→練習中（黄）→クリア（緑）」。小テスト・定期テストの正誤表（番号 名前 ○✕…）と「問題→タグ」の対応を貼れば、まちがえたタグに自",
+  "id": "/nigate-tag/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
